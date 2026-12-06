@@ -1,63 +1,39 @@
 # dawidolko.pl
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/dawidolko.pl/Build.yml?label=build&logo=github)](https://github.com/dawidolko/dawidolko.pl/actions)
-[![License](https://img.shields.io/github/license/dawidolko/dawidolko.pl)](https://github.com/dawidolko/dawidolko.pl/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/dawidolko.pl?style=social)](https://github.com/dawidolko/dawidolko.pl/stargazers)
+The personal website of Dawid Olko (the 2023-2024 version, still the main hub for his project list). It is a static multi-page site written without a frontend framework: hand-written HTML pages, styles authored in SASS, and plain JavaScript files loaded directly by the pages.
 
-## Overview
+The site holds the full project list. `data/projects.json` is the single source for the generated project pages, the project cards, `sitemap.xml`, `llms.txt` and `data/media.json`, which the newer [portfolio](https://github.com/dawidolko/portfolio) site also reads.
 
-A personal portfolio website showcasing projects, skills, and professional experience. This modern, responsive website serves as a comprehensive digital presence, featuring project galleries, technical skills, contact information, and interactive elements to engage visitors and potential employers.
+Live site: [dawidolko.pl](https://dawidolko.pl/)
 
-### Key Features
+## Features
 
-- 🎨 **Modern Design** - Clean and professional interface
-- 📂 **Project Showcase** - Portfolio of development work
-- 💼 **Professional Profile** - Skills and experience display
-- 📱 **Responsive Layout** - Optimized for all devices
-- 📧 **Contact Form** - Direct communication channel
-- 🚀 **Fast Performance** - Optimized loading speeds
-- 🌐 **SEO Optimized** - Enhanced search visibility
-- ⚡ **Interactive Elements** - Engaging user experience
+- Pages: Home, Projects, Studies, Blog, Gallery, Hobbies, FAQ, Contact and a 404 page
+- A generated detail page per project under `projects/<slug>/` (64 in the repository today)
+- Extensionless URLs (`/studies`, `/projects`) served from the matching `.html` file
+- Blog posts prerendered into `blog.html` so crawlers see the text
+- Contact form that posts to a separate PHP endpoint (`mail.php`)
+- Image scripts that convert HEIC photos and produce responsive WebP variants
+- SEO checks run with Node's built-in test runner
+- Installable as a PWA, an accessibility panel on every page
 
-## Technology Stack
+## Tech stack
 
-- **HTML5** - Semantic markup structure
-- **CSS3** - Modern styling and animations
-- **JavaScript** - Interactive functionality
-- **Responsive Design** - Mobile-first approach
-- **Performance Optimization** - Fast loading times
+From [`package.json`](https://github.com/dawidolko/dawidolko.pl/blob/main/package.json):
 
-## Project Structure
+- HTML5, SASS (`sass`), vanilla JavaScript
+- webpack 5 with `webpack-dev-server` (used as a build check, see [[Architecture]])
+- `sharp` and `heic-convert` for images
+- `kss` and `jsdoc` listed as dev dependencies for style and script docs
+- PHP for the contact form handler
+- GitHub Pages for hosting
 
-```
-dawidolko.pl/
-├── assets/
-│   ├── css/
-│   ├── js/
-│   └── images/
-├── projects/
-├── index.html
-└── README.md
-```
+## Pages
 
-## Quick Start
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/dawidolko.pl.git
-
-# Navigate to project
-cd dawidolko.pl
-
-# Open in browser
-open index.html
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+Licence: [MIT](https://github.com/dawidolko/dawidolko.pl/blob/main/LICENSE).
