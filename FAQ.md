@@ -9,9 +9,6 @@ The dev server serves `dist/`, which only holds the bundled scripts from the web
 **`npm run build:css` fails or breaks the styles.**
 The script compiles `src/styles/main.scss`, a path that does not exist (the partials are in `src/sass/`), and writes to `docs/assets/css/main.css`, while the pages load `src/css/main.css`. [AGENTS.md](https://github.com/dawidolko/dawidolko.pl/blob/main/AGENTS.md) also warns that the compiled CSS was hand-edited after the last SASS build, so recompiling would drop rules such as the accessibility block. Reconcile the two before compiling.
 
-**The README says the site is served from `docs/`. Is that right?**
-No. `docs/` only holds README images and screenshots. The site is served from the repository root.
-
 **I added screenshots for a project but they do not show.**
 Media is discovered when the generator runs. Rerun `npm run generate:projects` after adding files to `src/assets/img/work/<slug>/`.
 
