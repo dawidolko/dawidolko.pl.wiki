@@ -15,6 +15,8 @@ The repository has no GitHub Actions workflow. GitHub Pages serves the committed
 
 The pages post the form to `https://form.dawidolko.pl/mail.php`, a separate PHP host. The `mail.php` in this repository is that handler; it uses PHP's `mail()` and is not executed by GitHub Pages.
 
+![Contact page with a form and social media links](https://raw.githubusercontent.com/dawidolko/dawidolko.pl/main/docs/screenshots/contact.webp)
+
 ## Environment variables
 
 None. The scripts read no environment variables and there are no secrets in the workflow (there is no workflow).

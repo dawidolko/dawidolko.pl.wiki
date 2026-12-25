@@ -1,5 +1,7 @@
 # dawidolko.pl
 
+![dawidolko.pl: a picture of the project above a band with its logo, its name and dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/dawidolko.pl/images/banner.jpg)
+
 The personal website of Dawid Olko (the 2023-2024 version, still the main hub for his project list). It is a static multi-page site written without a frontend framework: hand-written HTML pages, styles authored in SASS, and plain JavaScript files loaded directly by the pages.
 
 The site holds the full project list. `data/projects.json` is the single source for the generated project pages, the project cards, `sitemap.xml`, `llms.txt` and `data/media.json`, which the newer [portfolio](https://github.com/dawidolko/portfolio) site also reads.
@@ -16,6 +18,12 @@ Live site: [dawidolko.pl](https://dawidolko.pl/)
 - Image scripts that convert HEIC photos and produce responsive WebP variants
 - SEO checks run with Node's built-in test runner
 - Installable as a PWA, an accessibility panel on every page
+
+![Home page of dawidolko.pl with hero section and navigation](https://raw.githubusercontent.com/dawidolko/dawidolko.pl/main/docs/screenshots/home.webp)
+
+![Projects page listing portfolio work with descriptions and links](https://raw.githubusercontent.com/dawidolko/dawidolko.pl/main/docs/screenshots/projects.webp)
+
+![Photo gallery page with a responsive image grid](https://raw.githubusercontent.com/dawidolko/dawidolko.pl/main/docs/screenshots/gallery.webp)
 
 ## Tech stack
 

@@ -50,6 +50,8 @@ After editing a post in `src/js/blog.js`:
 npm run prerender:blog
 ```
 
+![Blog page with article cards and imagery](https://raw.githubusercontent.com/dawidolko/dawidolko.pl/main/docs/screenshots/blog.webp)
+
 ## Images (optional)
 
 ```bash
